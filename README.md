@@ -3,8 +3,8 @@
 Public privacy policy and terms of use for the Toy Factory 404 Android game,
 served with GitHub Pages:
 
-- Privacy policy: https://hegdev2026.github.io/toyfactory404-policy/
-- Terms of use: https://hegdev2026.github.io/toyfactory404-policy/terms.html
+- Privacy policy: https://hegdev2026.github.io/toyfactory404-privacy/
+- Terms of use: https://hegdev2026.github.io/toyfactory404-privacy/terms.html
 
 Edit `index.html` or `terms.html` (shared style in `assets/site.css`) and push
 to `main`; Pages republishes in about a minute. Keep it in step with the
